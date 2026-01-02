@@ -1,0 +1,30 @@
+│── /assets
+│   │── /css
+│   │   └── styles.css
+│   │── /js
+│   │   └── script.js
+│   │── /images
+│── /includes
+│   │── header.php
+│   │── footer.php
+│── /pages
+│   │── home.php
+│   │── shop.php
+│   │── contact.php
+│── /admin
+│   │── dashboard.php
+│── /database
+│   │── db_config.php
+│── index.php
+│── shop.php
+│── contact.php
+│── about.php
+│── cart.php
+│── styles.css
+│── script.js
+│── .htaccess
+
+require 'db_config.php';
+app pass-gmmm gaqn sryx cnaa
+user-trendingvibeshorts@gmail.com
+pass-Anand@123
